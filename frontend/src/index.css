@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Public Sans", system-ui, sans-serif;
+  --color-paper: #eef1f4;
+  --color-ink: #12182b;
+  --color-stub: #0e7c7b;
+  --color-stub-dark: #0a5c5b;
+  --color-flag: #c2410c;
+}
+
+body { @apply bg-paper font-sans text-ink; }
+
+/* the dashed tear line between the date block and the details */
+.tear { border-left: 2px dashed rgb(18 24 43 / 0.25); }
+
+.field { @apply w-full rounded-md border border-ink/20 bg-white px-3 py-2 text-sm focus:border-stub focus:outline-2 focus:outline-stub; }
+.btn { @apply rounded-md bg-stub px-4 py-2 text-sm font-semibold text-white hover:bg-stub-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stub disabled:cursor-not-allowed disabled:bg-ink/25; }
+.btn-ghost { @apply rounded-md border border-ink/25 px-3 py-1.5 text-sm font-medium hover:bg-ink/5; }
